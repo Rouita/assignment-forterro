@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "WQQ8v7vC0pg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\source\\repos\\ProductInventory\\ProductInventory.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\serilog\\4.3.1\\serilog.4.3.1.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\serilog.sinks.file\\7.0.0\\serilog.sinks.file.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,6 @@
+2026-06-10 12:46:55 [INF] Attempting to add product: 'Laptop'
+2026-06-10 12:46:55 [INF] Attempting to add product: 'Mouse'
+2026-06-10 12:46:55 [INF] Attempting to add product: 'Desk Chair'
+2026-06-10 12:46:55 [INF] Fetching all products.
+2026-06-10 12:47:08 [INF] Searching products with name containing: 'Laptop'
+2026-06-10 12:47:08 [INF] Search returned 1 result(s).
